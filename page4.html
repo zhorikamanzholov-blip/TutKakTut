@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказать ТутКакТут</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="order">
+
+    <header class="main-header">
+        <div class="container flex-header">
+            <div class="logo">
+    <img src="image/логотип.png" alt="logo">
+    <span>ТутКакТут</span>
+</div>
+            <div class="burger-menu" id="burger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <div class="search-wolt-style">
+    <input type="text" id="search-input" placeholder="Поиск ресторана...">
+    <div class="search-icon-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7A00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+    </div>
+    <div id="search-results" class="wolt-results-dropdown"></div>
+</div>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="sign.html">Войти</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li class="btn active"><a href="page4.html">Заказать</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container1">
+    <h2 class="slider-title">Популярные заведения в ТутКакТут</h2>
+    <div class="slider-wrapper">
+        <button class="nav-button prev" onclick="sideScroll('left')">❮</button>
+        
+        <div class="carousel" id="food-carousel">
+            <div class="item">
+                <img src="image/баханди.png" alt="">
+                <div class="item-details"><p>Bahandi</p><strong>ТРЦ РИО</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/555 столовая.jpg" alt="">
+                <div class="item-details"><p>555 столовая</p><strong>ул.Сакена Жунусова, 2Б</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/sf кокшетау.jpg" alt="">
+                <div class="item-details"><p>Shaurma Food</p><strong>ул.Мухтара Ауэзова, 238а</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/бургер кинг.png" alt="">
+                <div class="item-details"><p>Бургер кинг</p><strong>ТРЦ Kokshe Mall</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/4753f2353b6e6476284fee2fd0ba8faa.jpg" alt="">
+                <div class="item-details"><p>KFC</p><strong>ул.Мухтара Ауэзова, 238а</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/маршал гриль.png" alt="">
+                <div class="item-details"><p>Marshal Grill</p><strong>ул.Мухтара Ауэзова, 189а</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/wedrink.webp" alt="">
+                <div class="item-details"><p>Wedrink</p><strong>ТРЦ РИО</strong></div>
+            </div>
+            <div class="item">
+                <img src="image/зебра кофе.webp" alt="">
+                <div class="item-details"><p>Zebra coffee</p><strong>ТРЦ РИО</strong></div>
+            </div>
+        </div>
+
+        <button class="nav-button next" onclick="sideScroll('right')">❯</button>
+    </div>
+</div>
+
+<section class="delivery-section">
+  <div class="section-header">
+    <h2 class="centered-title">Предложения рядом с вами</h2>
+  </div>
+<div class="cards-container">
+            <div class="delivery-card">
+  <div class="card-image">
+    <img src="image/донер.avif" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Doner Shop</h3>
+      <span class="delivery-time">15-20 мин</span>
+    </div>
+    <p class="restaurant-description">Хрустящие донеры</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 2.2</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/папа джонс.webp" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Papa Johns</h3>
+      <span class="delivery-time">25-35 мин</span>
+    </div>
+    <p class="restaurant-description">Горячая пицца — прямо из печи</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.9</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/DISCOVERY-COFFE.png" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Discovery coffee</h3>
+      <span class="delivery-time">5-10 мин</span>
+    </div>
+    <p class="restaurant-description">Кофе с характером — почувствуй силу</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.7</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/МясоRубка.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">МясоRубка</h3>
+      <span class="delivery-time">15-20 мин</span>
+    </div>
+    <p class="restaurant-description">Бургеры с дымком — вкус огня</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.7</span>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="brands-section">
+  <h2 class="brands-title">Наши партнеры</h2>
+  
+  <div class="slider-container">
+    <button class="slider-btn prev">‹</button>
+    
+    <div class="slider-viewport">
+      <div class="slider-track">
+        
+        <a href="https://lanzhou.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/ланджоу.avif" alt="Lanzhou">
+          </div>
+          <span class="brand-name">Lanzhou</span>
+        </a>
+
+        <a href="https://coffeeboom3.kamiqr.com/menu/basic" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/coffee boom.avif" alt="Coffee Boom">
+          </div>
+          <span class="brand-name">Coffee Boom</span>
+        </a>
+
+        <a href="https://small.kz/ru/kokshetau" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/small.avif" alt="Small">
+          </div>
+          <span class="brand-name">Small</span>
+        </a>
+
+        <a href="https://alloffburger.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/all of burger.avif" alt="All of Burger">
+          </div>
+          <span class="brand-name">All of Burger</span>
+        </a>
+
+        <a href="https://wolt.com/ru/kaz/nur-sultan/restaurant/nanduk-turkestan" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/nanduk.avif" alt="Nanduk">
+          </div>
+          <span class="brand-name">Nanduk</span>
+        </a>
+
+        <a href="https://shaurma-food.kz/zavtrak" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/sf кокшетау.jpg" alt="">
+          </div>
+          <span class="brand-name">SF Shaurma Food</span>
+        </a>
+
+        <a href="https://bobadochi.com/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/boba donuts.avif" alt="">
+          </div>
+          <span class="brand-name">Boba Donuts</span>
+        </a>
+
+        <a href="https://koreanstreetfood.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/korean street food.avif" alt="">
+          </div>
+          <span class="brand-name">Korean Street Food</span>
+        </a>
+
+        <a href="https://www.bk.com/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/burger king.avif" alt="">
+          </div>
+          <span class="brand-name">Burger King</span>
+        </a>
+
+        <a href="https://www.kfc.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/kfc.avif" alt="">
+          </div>
+          <span class="brand-name">KFC</span>
+        </a>
+
+        <a href="https://chitirchicken.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/ctr chicen.avif" alt="">
+          </div>
+          <span class="brand-name">Ctr Chicken</span>
+        </a>
+
+        <a href="https://europharma.kz/" class="brand-card" target="_blank">
+          <div class="brand-logo-wrapper">
+            <img src="image/europharma.avif" alt="">
+          </div>
+          <span class="brand-name">Europharma</span>
+        </a>
+
+      </div>
+    </div>
+
+    <button class="slider-btn next">›</button>
+  </div>
+</section>
+
+<section class="delivery-section">
+  <div class="section-header">
+    <h2 class="centered-title">Доступный выбор</h2>
+  </div>
+<div class="cards-container">
+            <div class="delivery-card">
+  <div class="card-image">
+    <img src="image/донериум.avif" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Donerium</h3>
+      <span class="delivery-time">30-40 мин</span>
+    </div>
+    <p class="restaurant-description">Настоящие донеры — как надо</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 2.2</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/донербро.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Doner Bro</h3>
+      <span class="delivery-time">55-65 мин</span>
+    </div>
+    <p class="restaurant-description">Приготовлено с любовью</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.3</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/nathan famous.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Nathan's Famous</h3>
+      <span class="delivery-time">45-55 мин</span>
+    </div>
+    <p class="restaurant-description">Мир крутится вокруг курицы</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 3.4</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/сочно.webp" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Soчно Шаурма</h3>
+      <span class="delivery-time">35-45 мин</span>
+    </div>
+    <p class="restaurant-description">Сочные донеры — текут от вкуса</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.5</span>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="delivery-section">
+  <div class="section-header">
+    <h2 class="centered-title">Самая быстрая доставка</h2>
+  </div>
+<div class="cards-container">
+            <div class="delivery-card">
+  <div class="card-image">
+    <img src="image/суши пицца.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Дракон</h3>
+      <span class="delivery-time">45-55 мин</span>
+    </div>
+    <p class="restaurant-description">Готовим с любовью для вас!</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.7</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/бургер et.webp" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Бургер Et</h3>
+      <span class="delivery-time">30-45 мин</span>
+    </div>
+    <p class="restaurant-description">Сочный бургер — мощный вкус</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.5</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/тетя.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Тетя Мотя</h3>
+      <span class="delivery-time">15-25 мин</span>
+    </div>
+    <p class="restaurant-description">Для всей семьи — с любовью</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.9</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/durum doner.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Durum Doner</h3>
+      <span class="delivery-time">25-35 мин</span>
+    </div>
+    <p class="restaurant-description">Донер — сочность в каждом укусе</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.4</span>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+ <div class="page-wrapper">
+        <section class="faq-container">
+            <div class="faq-header">
+                <h2 class="faq-title">#Вопросы-Ответы</h2>
+                <div class="faq-nav">
+                    <button class="nav-btn" onclick="slideFaq(-500)">←</button>
+                    <button class="nav-btn" onclick="slideFaq(500)">→</button>
+                </div>
+            </div>
+
+            <div class="faq-track" id="faq-track">
+                <a href="#ans1" class="faq-card">
+                    <img src="image/Курьер.png" alt="Чат" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Чат с Курьером-партнером</h3>
+                    </div>
+                </a>
+
+                <a href="#ans2" class="faq-card">
+                    <img src="image/доставка.png" alt="Wolt+" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">0₸ за доставку с ТутКакТут+</h3>
+                    </div>
+                </a>
+
+                <a href="#ans3" class="faq-card">
+                    <img src="image/мешок с монетами.png" alt="Wolt+" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Как активировать промокод?</h3>
+                    </div>
+                </a>
+
+                <a href="#ans4" class="faq-card">
+                    <img src="image/наличка.png" alt="Wolt+" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Как оплачивать наличными?</h3>
+                    </div>
+                </a>
+
+                <a href="#ans5" class="faq-card">
+                    <img src="image/замена товаров.webp" alt="Wolt+" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Как работает замена товаров?</h3>
+                    </div>
+                </a>
+
+                <a href="#ans6" class="faq-card">
+                    <img src="image/предзаказ.png" alt="Wolt+" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Как оформить предзаказ?</h3>
+                    </div>
+                </a>
+
+                <a href="#ans7" class="faq-card">
+                    <img src="image/доставка.png" alt="Тариф" class="faq-card-img">
+                    <div class="faq-card-info">
+                        <span class="label">СТАТЬЯ</span>
+                        <h3 class="card-text">Что такое Тариф за сервис?</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <div id="ans1" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Чат с Курьером-партнером</h1>
+                <p>Чат с курьером и партнёрами в сервисе «ТутКакТут» работает как удобный инструмент для быстрого общения и решения всех вопросов, связанных с доставкой. После оформления заказа пользователь автоматически получает доступ к чату, где может напрямую связаться с курьером, который выполняет доставку, а также при необходимости с представителем ресторана или партнёра. Это помогает оперативно уточнить статус заказа, время прибытия, детали адреса или внести небольшие корректировки, если это возможно на этапе доставки. Курьер, в свою очередь, может написать клиенту, если ему нужно уточнить местоположение, подъезд или другие важные детали, чтобы доставка прошла быстрее и без задержек. Все сообщения отображаются в реальном времени, поэтому общение происходит максимально быстро и удобно, без звонков и ожидания на линии. Такой чат создан для того, чтобы сделать процесс доставки прозрачным, простым и комфортным для всех участников.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans2" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>ТутКакТут+</h1>
+                <p>«ТутКакТут+» — это премиум-версия сервиса доставки, созданная для тех, кто хочет получать еду ещё быстрее, удобнее и с дополнительными преимуществами. Подписка открывает доступ к расширенным возможностям: приоритетная обработка заказов позволяет курьерам быстрее брать и доставлять ваши заказы, а значит время ожидания становится заметно меньше. Также пользователи «ТутКакТут+» получают специальные скидки и эксклюзивные акции от ресторанов-партнёров, которые недоступны обычным пользователям</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans3" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Как активировать промокод?</h1>
+                <p>Чтобы активировать промокод в сервисе «ТутКакТут», достаточно выполнить несколько простых шагов. Сначала перейдите в приложение или на сайт и авторизуйтесь в своём аккаунте. Затем выберите понравившиеся блюда и добавьте их в корзину. На этапе оформления заказа найдите поле «Промокод» и введите туда ваш код без ошибок. После этого нажмите кнопку подтверждения, и система автоматически проверит его действительность и применит скидку или бонус, если промокод активен. Убедитесь, что промокод введён правильно и не просрочен — тогда он сразу отобразится в итоговой сумме заказа.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans4" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Как оплачивать наличными?</h1>
+                <p>«Оплата наличными в сервисе «ТутКакТут» происходит максимально просто и удобно. При оформлении заказа вы можете выбрать способ оплаты «Наличными курьеру». После этого курьер привозит ваш заказ по указанному адресу, и вы оплачиваете его прямо при получении. Можно заранее подготовить нужную сумму или, если у курьера есть сдача, он вернёт её на месте. Такой способ оплаты подходит тем, кто предпочитает расплачиваться после получения заказа и не использовать банковские карты или онлайн-платежи.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans5" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Как работает замена товаров?</h1>
+                <p>Замена товаров в «ТутКакТут» работает для того, чтобы вы всегда получали заказ максимально быстро и без отмены, даже если какого-то продукта временно нет в наличии. Если в выбранном вами ресторане или магазине отсутствует определённый товар, система или сотрудник партнёра предлагает аналогичную замену по похожей цене и качеству. Перед заменой курьер или оператор обязательно связывается с вами через приложение или чат, чтобы уточнить, подходит ли предложенный вариант. Вы всегда можете согласиться на замену или отказаться от неё — в таком случае товар просто убирается из заказа или подбирается другой вариант. Всё это делается для того, чтобы доставка не задерживалась, а вы получали максимально комфортный сервис без лишних ожиданий.
+
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans6" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Как оформить предзаказ?</h1>
+                <p>Оформить предзаказ в «ТутКакТут» очень просто. Для этого выберите нужные блюда или товары в приложении или на сайте и добавьте их в корзину. Далее перейдите к оформлению заказа и укажите адрес доставки. На этом этапе выберите функцию «Предзаказ» и установите удобное время и дату, когда вы хотите получить свой заказ. После подтверждения система сохранит ваш заказ и передаст его в работу ближе к выбранному времени, чтобы всё было свежим и готовым к доставке. Перед отправкой вы получите уведомление о статусе заказа, а курьер доставит его точно в указанное время.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="ans7" class="faq-overlay">
+        <div class="overlay-inner">
+            <a href="#" class="btn-close">← Назад</a>
+            <div class="content">
+                <h1>Что такое тариф за сервис?</h1>
+                <p>Тариф за сервис в «ТутКакТут» — это небольшая дополнительная плата, которая добавляется к заказу при оформлении и помогает поддерживать и улучшать работу всего сервиса доставки. Он нужен для того, чтобы обеспечивать стабильную работу приложения, развивать новые функции, улучшать качество поддержки пользователей и делать доставку быстрее и удобнее. Также часть этих средств может идти на поддержку курьеров и улучшение условий доставки, особенно в загруженные часы или при большом спросе. Тариф за сервис отображается отдельно в чеке, поэтому вы всегда заранее видите, сколько и за что платите.
+</p>
+            </div>
+        </div>
+    </div>
+
+<section class="delivery-section">
+  <div class="section-header">
+    <h2 class="centered-title">Лучший рейтинг</h2>
+  </div>
+<div class="cards-container">
+            <div class="delivery-card">
+  <div class="card-image">
+    <img src="image/суши.webp" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Лосось №1 Кокшетау</h3>
+      <span class="delivery-time">45-55 мин</span>
+    </div>
+    <p class="restaurant-description">Свежие суши — с первого укуса</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.8</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/тандау фуд.webp" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Tandau Food</h3>
+      <span class="delivery-time">40-50 мин</span>
+    </div>
+    <p class="restaurant-description">Настоящие донеры — как надо</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.7</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/шашлык.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Шашлык ovv13</h3>
+      <span class="delivery-time">45-55 мин</span>
+    </div>
+    <p class="restaurant-description">Сочный шашлык — прямо с огня</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.8</span>
+    </div>
+  </div>
+</div>
+
+<div class="delivery-card">
+  <div class="card-image">
+    <img src="image/чикены.jpg" alt="">
+    <span class="promo-badge">Скидка 2000₸</span>
+  </div>
+  
+  <div class="card-content">
+    <div class="card-header">
+      <h3 class="restaurant-name">Chef Chicken</h3>
+      <span class="delivery-time">35-55 мин</span>
+    </div>
+    <p class="restaurant-description">Курица — твой идеальный выбор</p>
+    
+    <div class="card-footer">
+      <span class="price-tag">0 KZT</span>
+      <span class="rating">⭐ 4.2</span>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<footer id="footer">
+        <div class="footer-overlay">
+            <div class="container title-text">
+                <h4>Contacts</h4>
+                <h1>Feedback for clients</h1>
+            </div>
+
+            <div class="container footer-content">
+                <div class="footer-left">
+                    <h2>Hours</h2>
+                    <p><i class="fas fa-clock"></i> Monday .. Friday - 8am - 10pm</p>
+                    <p><i class="fas fa-clock"></i> Saturday .. Sunday - 8am - 3pm</p>
+                </div>
+                <div class="footer-right">
+                    <h2>Contacts</h2>
+                    <p><i class="fas fa-location-arrow"></i> #123456, Almaty city, KZ</p>
+                    <p><i class="fas fa-envelope"></i> woltkokshetau@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +7 (777) 555-55-55</p>
+
+    <div class="socials">
+    <a href="https://www.instagram.com/tutkaktut_food?igsh=MTI0YTMxa3A1aTJ0bg%3D%3D&utm_source=qr" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://t.me/amanzho1ovzh" target="_blank">
+        <i class="fab fa-telegram"></i>
+    </a>
+
+    <a href="https://whatsapp.com/channel/0029VaVxXGDGehEKmnWrE50z" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://youtu.be/EdKML3DhF6o?si=zXRTfj7e87FGY-sv" target="_blank">
+        <i class="fab fa-youtube"></i>
+    </a>
+</div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const params = new URLSearchParams(window.location.search);
+        const searchQuery = params.get('search');
+        if (!searchQuery) return;
+
+        const query = searchQuery.toLowerCase().trim();
+        let firstMatch = null;
+
+        // Поиск в карусели
+        document.querySelectorAll('.item').forEach(item => {
+            const name = item.querySelector('.item-details p');
+            if (name && name.textContent.toLowerCase().includes(query)) {
+                if (!firstMatch) firstMatch = item;
+            }
+        });
+
+        // Поиск в карточках доставки
+        document.querySelectorAll('.delivery-card').forEach(card => {
+            const name = card.querySelector('.restaurant-name');
+            if (name && name.textContent.toLowerCase().includes(query)) {
+                if (!firstMatch) firstMatch = card;
+            }
+        });
+
+        // Поиск в партнёрах
+        document.querySelectorAll('.brand-card').forEach(card => {
+            const name = card.querySelector('.brand-name');
+            if (name && name.textContent.toLowerCase().includes(query)) {
+                if (!firstMatch) firstMatch = card;
+            }
+        });
+
+        // Скролл к первому найденному
+        if (firstMatch) {
+            setTimeout(() => {
+                firstMatch.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 300);
+        }
+
+        // Заполняем поисковик значением
+        const searchInput = document.getElementById('search-input');
+        if (searchInput) searchInput.value = searchQuery;
+    });
+    </script>
+</body>
+
+</html>
